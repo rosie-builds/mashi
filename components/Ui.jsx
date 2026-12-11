@@ -9,8 +9,10 @@ import { BRANDS } from '@/lib/data';
 export function Reveal({ children, delay = 0, y = 22, className = '' }) {
   const reduce = useReducedMotion();
   if (reduce) return <div className={className}>{children}</div>;
+  // Content must never be invisible in the server HTML: it starts fully opaque and
+  // only the offset animates, so a no-JS render (or a slow phone) still shows everything.
   return (
-    <motion.div className={className} initial={{ opacity: 0, y }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.55, delay, ease: [0.22, 0.61, 0.36, 1] }}>
+    <motion.div className={className} initial={{ opacity: 1, y }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: 0.55, delay, ease: [0.22, 0.61, 0.36, 1] }}>
       {children}
     </motion.div>
   );
