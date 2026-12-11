@@ -945,3 +945,19 @@ html{overflow-x:clip}
 .news-form input{width:0;flex:1 1 auto}
 @media(max-width:980px){.news{grid-template-columns:minmax(0,1fr)}}
 .hero-glow{max-width:100%}
+/* primary actions carry the accent: one orange for every commit action */
+.btn{background:var(--accent);color:#fff}
+.btn:hover{background:var(--accent-deep);box-shadow:0 14px 34px -16px rgba(217,77,26,.55)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn-line:hover{background:rgba(21,18,16,.05);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn-light{background:var(--paper-2);color:var(--ink);box-shadow:none}
+.btn-light:hover{background:#fff}
+.coupon button{background:var(--accent);color:#fff}
+.coupon button:hover{background:var(--accent-deep)}
+.pdp-actions .btn{background:var(--accent);color:#fff}
+.pdp-actions .btn:hover{background:var(--accent-deep)}
+.wish-btn{background:var(--paper-2);box-shadow:inset 0 0 0 1px var(--line)}
+.promo .btn{background:#fff;color:var(--ink)}
+.promo .btn:hover{background:#fff}
+.hero .btn-light{background:var(--paper-2);color:var(--ink)}
+.tick{background:var(--accent)}

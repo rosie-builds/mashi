@@ -10,7 +10,7 @@ An Egyptian sneaker and streetwear store, built as a demo storefront. Arabic-fir
 
 The first build was brutalist: 2px borders everywhere, Anton display type, sticker badges, stacked marquees. This rebuild replaces that with the soft, app-led language premium sneaker commerce uses now, after a reference the owner sent (a streetwear app UI: orange accent on cream, pill buttons, rounded cards, one orange word in the headline, tab bar on mobile).
 
-- **Palette** — warm cream (`#fbf7f0`) and near-black ink (`#151210`), with one accent: orange `#f2622a`. The accent is the action colour: primary buttons, the highlighted word in the hero headline, the order-confirmed tick, active tab. Everything else is neutral, so the accent never has to compete.
+- **Palette** — warm cream (`#fbf7f0`) and near-black ink (`#151210`), with one accent: orange `#f2622a`. Every primary action is that orange pill: hero CTA, add to cart, cart checkout, checkout submit, order CTAs, coupon apply, the sticky buy bar. Ink is kept for text and the announcement bar, so the accent never has to compete.
 - **Shape** — no hard borders anywhere. Cards sit on soft tinted studio panels (the product photo multiplied over a tint pulled from the product's own colourway), radius 22–30px, depth from layered low-opacity shadows rather than outlines. Buttons are full pills.
 - **Type** — Inter Tight for Latin (variable, self-hosted) and IBM Plex Sans Arabic for Arabic, one deliberate scale, tight tracking on headlines (`-0.045em`), micro-labels at 11px with wide tracking. No display faces, no all-caps shouting.
 - **Rhythm** — cream sections, a sand band, a dark editorial band, an orange promo card, so the page breathes instead of sitting on one flat tone.
@@ -73,10 +73,14 @@ All captured from the live URL at 1440 and 390, Arabic and English.
 
 ![Home Arabic mobile](screenshots/09-home-ar-mobile.jpg)
 
-**Shop and product, Arabic, 390** — filter bottom sheet, sticky orange buy bar.
+**Shop and product, Arabic, 390** — filter bottom sheet, sticky orange buy bar pinned over the tab bar.
 
 ![Shop Arabic mobile](screenshots/10-shop-ar-mobile.jpg)
 ![Product Arabic mobile](screenshots/11-product-ar-mobile.jpg)
+
+**Product add-to-cart, Arabic, 390** — the primary action is the orange pill, scrolled to where the sticky buy bar takes over.
+
+![Product buy bar Arabic mobile](screenshots/13-product-buybar-ar-mobile.jpg)
 
 **Home, English, 390**
 
