@@ -3,7 +3,7 @@ import fs from 'node:fs';
 const BASE = 'https://rosie-builds.github.io/mashi';
 const OUT = 'shots-live';
 fs.mkdirSync(OUT, { recursive: true });
-const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--hide-scrollbars'] });
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--hide-scrollbars', '--user-data-dir=/tmp/chrome-shots-' + Date.now(), '--no-first-run', '--disable-dev-shm-usage'] });
 async function grab(name, path, w, h, mobile = false, full = false) {
   const p = await b.newPage();
   await p.setViewport({ width: w, height: h, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: mobile ? 2 : 1 });

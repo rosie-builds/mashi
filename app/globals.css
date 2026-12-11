@@ -348,3 +348,8 @@ html[lang=ar] .about-hero h1{line-height:1.12}
 .thumbs button{min-width:0}
 .shop-layout>*{min-width:0}
 .hero-meta b[dir=ltr]{unicode-bidi:isolate}
+/* gallery: single-column flow with a thumbnail row (removes RTL overflow risk) */
+.gallery{display:flex;flex-direction:column;gap:12px}
+.thumbs{flex-direction:row;flex-wrap:wrap}
+.thumbs button{flex:0 0 84px}
+.gmain{width:100%}
