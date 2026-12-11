@@ -5,18 +5,41 @@
   "start_url": "/mashi/ar/",
   "scope": "/mashi/",
   "display": "standalone",
-  "background_color": "#f8f7f2",
-  "theme_color": "#0c0c0d",
+  "background_color": "#faf8f4",
+  "theme_color": "#131211",
   "lang": "ar",
   "dir": "rtl",
-  "categories": ["shopping"],
+  "categories": [
+    "shopping"
+  ],
   "icons": [
-    { "src": "/mashi/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/mashi/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/mashi/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/mashi/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mashi/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mashi/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "المتجر", "url": "/mashi/ar/shop/" },
-    { "name": "السلة", "url": "/mashi/ar/cart/" }
+    {
+      "name": "المتجر",
+      "url": "/mashi/ar/shop/"
+    },
+    {
+      "name": "السلة",
+      "url": "/mashi/ar/cart/"
+    }
   ]
 }

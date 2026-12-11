@@ -12,9 +12,9 @@ export default function Shop({ params }) {
   const d = T[params.lang];
   return (
     <>
-      <div className="pagehead">
+      <div className="page-head">
         <div className="wrap">
-          <div className="crumb">MASHI / {d.nav.shop}</div>
+          <div className="crumb"><a href={`/${params.lang}/`}>MASHI</a><span className="sep">/</span><span>{d.nav.shop}</span></div>
           <h1>{d.shop.title}</h1>
           <p className="sub">{d.shop.sub}</p>
         </div>

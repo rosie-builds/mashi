@@ -1,7 +1,7 @@
 import '../../public/fonts/fonts.css';
 import '../globals.css';
 import { CartProvider } from '@/lib/store';
-import { Header, Footer } from '@/components/Shell';
+import { Header, Footer, CartDrawer, TabBar } from '@/components/Shell';
 import { T, DIR, LANGS } from '@/lib/dict';
 
 export const metadata = {
@@ -13,7 +13,7 @@ export const metadata = {
 
 export function generateStaticParams() { return LANGS.map((lang) => ({ lang })); }
 
-export const viewport = { themeColor: '#0c0c0d', width: 'device-width', initialScale: 1 };
+export const viewport = { themeColor: '#faf8f4', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 
 export default function LangLayout({ children, params }) {
   const lang = params.lang === 'en' ? 'en' : 'ar';
@@ -25,6 +25,8 @@ export default function LangLayout({ children, params }) {
           <Header lang={lang} />
           <main id="main">{children}</main>
           <Footer lang={lang} />
+          <CartDrawer lang={lang} />
+          <TabBar lang={lang} />
         </CartProvider>
         <script dangerouslySetInnerHTML={{ __html: `if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/mashi/sw.js',{scope:'/mashi/'}).catch(function(){})})}` }} />
       </body>

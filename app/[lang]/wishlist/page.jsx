@@ -8,7 +8,12 @@ export default function Wishlist({ params }) {
   const d = T[params.lang];
   return (
     <>
-      <div className="pagehead"><div className="wrap"><div className="crumb">MASHI / {d.nav.wishlist}</div><h1>{d.wish.title}</h1></div></div>
+      <div className="page-head">
+        <div className="wrap">
+          <div className="crumb"><a href={`/${params.lang}/`}>MASHI</a><span className="sep">/</span><span>{d.nav.wishlist}</span></div>
+          <h1>{d.wish.title}</h1>
+        </div>
+      </div>
       <WishlistClient lang={params.lang} />
     </>
   );

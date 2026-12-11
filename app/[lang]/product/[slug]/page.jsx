@@ -4,8 +4,7 @@ import { t } from '@/lib/ui';
 import ProductDetail from '@/components/ProductDetail';
 
 export function generateStaticParams() {
-  const langs = ['ar', 'en'];
-  return langs.flatMap((lang) => PRODUCTS.map((p) => ({ lang, slug: p.slug })));
+  return ['ar', 'en'].flatMap((lang) => PRODUCTS.map((p) => ({ lang, slug: p.slug })));
 }
 
 export function generateMetadata({ params }) {

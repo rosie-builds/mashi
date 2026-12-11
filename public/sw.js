@@ -1,4 +1,4 @@
-const V = 'mashi-v1';
+const V = 'mashi-v2';
 const SHELL = ['/mashi/ar/', '/mashi/en/', '/mashi/ar/offline/', '/mashi/en/offline/', '/mashi/manifest.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

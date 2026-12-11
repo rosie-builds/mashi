@@ -8,7 +8,12 @@ export default function Checkout({ params }) {
   const d = T[params.lang];
   return (
     <>
-      <div className="pagehead"><div className="wrap"><div className="crumb">MASHI / {d.cart.checkout}</div><h1>{d.checkout.title}</h1></div></div>
+      <div className="page-head">
+        <div className="wrap">
+          <div className="crumb"><a href={`/${params.lang}/`}>MASHI</a><span className="sep">/</span><a href={`/${params.lang}/cart/`}>{d.nav.cart}</a><span className="sep">/</span><span>{d.checkout.title}</span></div>
+          <h1>{d.checkout.title}</h1>
+        </div>
+      </div>
       <CheckoutClient lang={params.lang} />
     </>
   );

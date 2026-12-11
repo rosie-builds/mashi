@@ -29,6 +29,8 @@ export function CartProvider({ children }) {
   const [orders, setOrders] = useState([]);
   const [coupon, setCoupon] = useState(null);
   const [ready, setReady] = useState(false);
+  const [cartOpen, setCartOpen] = useState(false);
+  const [toast, setToast] = useState(null);
 
   useEffect(() => {
     setCart(read(KEY.cart, [])); setWish(read(KEY.wish, []));
@@ -77,7 +79,15 @@ export function CartProvider({ children }) {
     return order;
   };
 
-  return <Ctx.Provider value={{ ready, cart: lines, count, subtotal, discount, shipFree, coupon, applyCoupon, add, setQty, remove, clear, wish, toggleWish, orders, placeOrder }}>{children}</Ctx.Provider>;
+  // lightweight toast for quick-add feedback
+  const notify = (text) => { setToast(text); };
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 2600);
+    return () => clearTimeout(t);
+  }, [toast]);
+
+  return <Ctx.Provider value={{ ready, cart: lines, count, subtotal, discount, shipFree, coupon, applyCoupon, add, setQty, remove, clear, wish, toggleWish, orders, placeOrder, cartOpen, setCartOpen, toast, notify }}>{children}</Ctx.Provider>;
 }
 
 export function useStore() { return useContext(Ctx); }
