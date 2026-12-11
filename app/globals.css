@@ -340,3 +340,11 @@ html[lang=ar] .about-hero h1{line-height:1.12}
 .center-page p{color:var(--grey);margin:14px 0 24px;max-width:44ch}
 @media(max-width:900px){.shop-layout{grid-template-columns:1fr;padding-top:18px}.filters{position:static;display:none}.filters.open{display:block}.fbtn{display:inline-flex}.pdp{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.thumbs{flex-direction:row;order:2}.thumbs button{flex:1}.cart-grid,.co-grid,.contact-grid,.about-hero{grid-template-columns:1fr}.summary{position:static}.about-hero img{border-inline-start:0;border-top:2px solid var(--ink);max-height:380px}.values{grid-template-columns:1fr}.ftr-top{grid-template-columns:1fr}.ftr-cols{grid-template-columns:repeat(2,1fr);gap:24px}.fields{grid-template-columns:1fr}.cline{grid-template-columns:72px 1fr;gap:12px}.cline img{width:72px;height:72px}.cline .right{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between;width:100%}}
 @media(max-width:640px){.pdp-actions{flex-direction:column}.wishbtn{padding:13px}.gmain img{aspect-ratio:1/1}.refbox{flex-direction:column;align-items:flex-start}}
+/* layout hardening: grid children must be allowed to shrink below their content width */
+.pdp>*{min-width:0}
+.gallery{min-width:0}
+.gmain{min-width:0;aspect-ratio:1/1}
+.gmain img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.thumbs button{min-width:0}
+.shop-layout>*{min-width:0}
+.hero-meta b[dir=ltr]{unicode-bidi:isolate}

@@ -29,8 +29,8 @@ export default function Home({ params }) {
             <div className="hero-meta">
               <div><b>14</b><span>{lang === 'ar' ? 'موديل' : 'models'}</span></div>
               <div><b>7</b><span>{lang === 'ar' ? 'ماركات' : 'brands'}</span></div>
-              <div><b>36–46</b><span>{lang === 'ar' ? 'مقاس أوروبي' : 'EU sizes'}</span></div>
-              <div><b>2–4</b><span>{lang === 'ar' ? 'أيام توصيل' : 'days delivery'}</span></div>
+              <div><b dir="ltr">36–46</b><span>{lang === 'ar' ? 'مقاس أوروبي' : 'EU sizes'}</span></div>
+              <div><b dir="ltr">2–4</b><span>{lang === 'ar' ? 'أيام توصيل' : 'days delivery'}</span></div>
             </div>
           </div>
           <div className="hero-media">
