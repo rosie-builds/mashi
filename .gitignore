@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+shots/
+qa.mjs
+dbg.mjs
+contact.jpg
+*.log
