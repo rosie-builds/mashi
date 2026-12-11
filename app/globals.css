@@ -353,3 +353,4 @@ html[lang=ar] .about-hero h1{line-height:1.12}
 .thumbs{flex-direction:row;flex-wrap:wrap}
 .thumbs button{flex:0 0 84px}
 .gmain{width:100%}
+.thumbs img{height:auto}
